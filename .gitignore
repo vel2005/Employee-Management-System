@@ -1,0 +1,20 @@
+# Global Ignore
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+.idea/
+.vscode/
+
+# Node
+node_modules/
+dist/
+dist-ssr
+*.local
+
+# Java / Maven
+target/
+.mvn/wrapper/maven-wrapper.jar
+*.class
+*.jar
+*.war
